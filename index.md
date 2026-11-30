@@ -1,6 +1,6 @@
 # Privacy Policy — Grocressy
 
-**Last updated: 27 November 2026**
+**Last updated: 30 November 2026**
 
 Grocressy keeps your shopping data on your device and works fully without
 an account. Signing in with Google is optional; it only adds backup and
@@ -61,6 +61,18 @@ have the microphone permission.
 There is no required account (an optional Google sign-in exists, see
 below), and your shopping list, purchase history and prices are never sent
 anywhere unless you sign in to sync your lists.
+
+**Grocressy Pro subscriptions.** Pro is optional. Payment is handled
+entirely by Google Play: Grocressy never sees your card or payment details.
+To check whether you have Pro, the app uses RevenueCat, a subscription
+service. RevenueCat receives a record of your Play purchase (which plan,
+purchase token, dates, price and country) and a random app user ID. If you
+are signed in, that ID is your account's sign-in ID so Pro follows you to
+other devices; your name and email are not sent. Your shopping list,
+purchase history and prices are never sent to RevenueCat. RevenueCat's
+policy: https://www.revenuecat.com/privacy
+You can cancel a subscription at any time in Google Play → Payments &
+subscriptions.
 
 **Usage and crash data.** Grocressy uses Google's Firebase Analytics and
 Crashlytics to understand how the app is used and to fix crashes. This
@@ -157,6 +169,9 @@ requested, as described above.
 **When you use voice add:** your voice, sent by Google's speech service
 (not by Grocressy) to be turned into text.
 
+**If you buy Pro:** your Google Play purchase record and a random app
+user ID (your sign-in ID if signed in), sent to RevenueCat as described above.
+
 **What you export yourself.** When you tap Export, Grocressy writes a file
 into its own cache directory and hands it to Android's share sheet. Where
 that file goes — email, cloud drive, another app — is entirely your
@@ -227,6 +242,13 @@ prompts about:
   items fire at the time you picked, when Android allows it. Recent Android
   versions leave it off unless you turn it on in system settings; the
   reminder then arrives a little late instead. Grocressy never asks for it.
+- **Fingerprint** (`USE_BIOMETRIC`, `USE_FINGERPRINT`) — only if you turn
+  on the app lock (Settings → Security). Android checks your fingerprint on
+  the phone and tells Grocressy only "yes" or "no"; no fingerprint data
+  reaches the app. Your app-lock PIN is stored only as a salted hash in the
+  phone's secure storage and is never backed up or sent anywhere.
+- **Google Play billing** (`com.android.vending.BILLING`) — lets you buy
+  Grocressy Pro through Google Play.
 
 That is the complete list. The app does not access your location,
 contacts, microphone, files outside its own storage, or any hardware
@@ -262,6 +284,11 @@ If you cannot do that, write to the developer contact address listed on the
 app's Google Play page from the email address of the account and ask for it
 to be deleted. Your sign-in record, the lists you own and your membership
 of shared lists are then deleted within 30 days. Nothing is kept afterwards.
+
+If you bought Pro, RevenueCat keeps a record of that Google Play purchase
+so your subscription keeps working. To have it deleted, write to the
+developer contact address listed on the app's Google Play page. Google
+keeps its own payment records under Google's policies.
 
 ## Children
 
