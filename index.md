@@ -1,6 +1,6 @@
 # Privacy Policy — Grocressy
 
-**Last updated: 16 November 2026**
+**Last updated: 27 November 2026**
 
 Grocressy keeps your shopping data on your device and works fully without
 an account. Signing in with Google is optional; it only adds backup and
@@ -39,10 +39,28 @@ dismissed, purely so the same one does not keep reappearing — see
 
 ## What is collected
 
-Nothing for advertising. Grocressy contains no advertising libraries, does
-not use your advertising ID and has no required account (an optional
-Google sign-in exists, see below), and your shopping list, purchase history
-and prices are never sent anywhere unless you sign in to sync your lists.
+**Ads.** Grocressy shows ads through Google AdMob so it can stay free.
+There are no ads in your first 3 days. Banners only ever appear on the
+History and Insights screens, never on your shopping list, and some
+features (receipt scanning, backup and export, more than 3 lists) can be
+unlocked for one app session by choosing to watch a short ad. Pro users see
+no ads. To choose and count ads, AdMob receives your device's advertising
+ID, IP address and basic device information. Where the law requires it
+(for example in the EEA and the UK), Google asks for your consent before
+any ad is requested, and you can change your choice at any time under
+**Settings → Ad privacy choices**. You can also reset or delete your
+advertising ID in Android's settings. Your shopping list, purchase history
+and prices are never shared with AdMob. Google's own policy:
+https://policies.google.com/technologies/ads
+
+**Voice add.** When you tap the microphone, Android opens Google's speech
+service. Google records what you say and converts it to text, and gives
+Grocressy only the text. Grocressy never records audio itself and does not
+have the microphone permission.
+
+There is no required account (an optional Google sign-in exists, see
+below), and your shopping list, purchase history and prices are never sent
+anywhere unless you sign in to sync your lists.
 
 **Usage and crash data.** Grocressy uses Google's Firebase Analytics and
 Crashlytics to understand how the app is used and to fix crashes. This
@@ -132,6 +150,13 @@ with Google**. Signed out, none of it happens.
 
 ## What leaves your device
 
+**For ads** (from your 4th day, never for Pro users): your advertising ID,
+IP address and device information, sent to Google AdMob when an ad is
+requested, as described above.
+
+**When you use voice add:** your voice, sent by Google's speech service
+(not by Grocressy) to be turned into text.
+
 **What you export yourself.** When you tap Export, Grocressy writes a file
 into its own cache directory and hands it to Android's share sheet. Where
 that file goes — email, cloud drive, another app — is entirely your
@@ -193,6 +218,9 @@ prompts about:
 - **Internet access** (`INTERNET`) and **network state** — used for the
   barcode lookup, app announcements, the optional sign-in and list sync,
   and, when AI-assisted scanning is on, the AI features described above.
+- **Advertising ID** (`com.google.android.gms.permission.AD_ID`) — lets
+  Google AdMob read your resettable advertising ID to choose and count ads,
+  as described above.
 - **Run at startup** (`RECEIVE_BOOT_COMPLETED`) — only re-arms reminders
   you switched on after the phone restarts.
 - **Exact alarms** (`SCHEDULE_EXACT_ALARM`) — lets a reminder you set for
@@ -201,9 +229,10 @@ prompts about:
   reminder then arrives a little late instead. Grocressy never asks for it.
 
 That is the complete list. The app does not access your location,
-contacts, microphone, files outside its own storage, your advertising ID,
-or any hardware identifier (analytics uses only a random, app-specific ID,
-as described above). The camera is used only while a scanning screen is open;
+contacts, microphone, files outside its own storage, or any hardware
+identifier. The advertising ID is used only by AdMob for ads (analytics
+uses its own random, app-specific ID and not the advertising ID, as
+described above). The camera is used only while a scanning screen is open;
 nothing is recorded and no frame is kept.
 
 ## Deleting your data
