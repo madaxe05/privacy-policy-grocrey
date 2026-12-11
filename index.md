@@ -1,6 +1,6 @@
 # Privacy Policy — Grocressy
 
-**Last updated: 30 November 2026**
+**Last updated: 11 December 2026**
 
 Grocressy keeps your shopping data on your device and works fully without
 an account. Signing in with Google is optional; it only adds backup and
@@ -78,7 +78,7 @@ subscriptions.
 Crashlytics to understand how the app is used and to fix crashes. This
 sends anonymous information such as which screens are opened, how long the
 app is used, your device model, Android version, approximate country, and
-the technical details of any crash or error. It is tied only to a random ID
+the technical details of any crash or error. Anonymous in-app usage events (which features are used, such as items added, trips completed and paywall views, never item names, prices or list contents) are sent to Google Analytics for Firebase to improve the app. It is tied only to a random ID
 created for this app install, never to your name, account or shopping
 data, and is not used for advertising.
 
